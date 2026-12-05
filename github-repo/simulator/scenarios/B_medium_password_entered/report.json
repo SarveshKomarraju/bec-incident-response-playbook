@@ -1,0 +1,12 @@
+{
+  "scenario": "A bookkeeper reports typing her password into a 'Microsoft' page from an email about a voicemail, then realized the address looked wrong.",
+  "user": "rpatel@harborpine.example",
+  "department": "Bookkeeping",
+  "password_entered": true,
+  "home_location": {
+    "city": "Cary, NC",
+    "country": "US",
+    "lat": 35.79,
+    "lon": -78.78
+  }
+}

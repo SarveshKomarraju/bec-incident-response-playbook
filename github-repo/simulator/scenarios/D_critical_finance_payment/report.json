@@ -1,0 +1,12 @@
+{
+  "scenario": "A vendor calls Finance to confirm 'the new bank details' the Accounts Payable lead emailed this morning. She never sent that email, and she approved an MFA prompt earlier on a login page that looked normal.",
+  "user": "kshaw@harborpine.example",
+  "department": "Finance",
+  "password_entered": true,
+  "home_location": {
+    "city": "Cary, NC",
+    "country": "US",
+    "lat": 35.79,
+    "lon": -78.78
+  }
+}
