@@ -1,0 +1,47 @@
+[
+  {
+    "createdDateTime": "2026-12-07T07:58:00Z",
+    "userPrincipalName": "kshaw@harborpine.example",
+    "ipAddress": "24.163.12.40",
+    "location": {
+      "city": "Cary",
+      "countryOrRegion": "US",
+      "lat": 35.79,
+      "lon": -78.78
+    },
+    "signInType": "interactive",
+    "appDisplayName": "Office 365 Exchange Online",
+    "deviceDetail": "Windows 11 / Edge",
+    "status": "Success"
+  },
+  {
+    "createdDateTime": "2026-12-07T08:12:30Z",
+    "userPrincipalName": "kshaw@harborpine.example",
+    "ipAddress": "45.141.84.120",
+    "location": {
+      "city": "Lagos",
+      "countryOrRegion": "NG",
+      "lat": 6.52,
+      "lon": 3.38
+    },
+    "signInType": "non-interactive",
+    "appDisplayName": "Office 365 Exchange Online",
+    "deviceDetail": "Unknown",
+    "status": "Success"
+  },
+  {
+    "createdDateTime": "2026-12-07T08:20:05Z",
+    "userPrincipalName": "kshaw@harborpine.example",
+    "ipAddress": "45.141.84.120",
+    "location": {
+      "city": "Lagos",
+      "countryOrRegion": "NG",
+      "lat": 6.52,
+      "lon": 3.38
+    },
+    "signInType": "interactive",
+    "appDisplayName": "Office 365 Exchange Online",
+    "deviceDetail": "Windows 11 / Edge",
+    "status": "Success"
+  }
+]
