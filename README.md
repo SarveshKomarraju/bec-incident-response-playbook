@@ -14,7 +14,7 @@ repository is fictional.
 | `playbook/` | The full playbook (PDF), covering detection and triage, analysis, containment, eradication and recovery, communication, and lessons from my research |
 | `simulator/` | The BEC Triage Simulator: Python triage logic, tests, four sample incidents, and a web page that runs the Python in the browser |
 
-**Try the simulator:** https://YOUR-USERNAME.github.io/YOUR-REPO-NAME/simulator/
+**Try the simulator:** https://sarveshkomarraju.github.io/bec-incident-response-playbook/simulator/
 
 ## Background
 
